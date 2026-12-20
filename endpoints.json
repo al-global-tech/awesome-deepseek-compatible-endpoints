@@ -153,7 +153,7 @@
     "host": "api.martllm.com",
     "base_path": "/v1",
     "region": "global",
-    "billing": "per-token USD, marketplace: no fixed rate, each call billed what the provider offer that served it charged (rates shown = cheapest offer on the model page on the Verified date); prepaid from $5, card or PayPal",
+    "billing": "per-token USD, marketplace: no fixed rate, each call costs the price shown on the offer that serves it (rates shown = cheapest offer on the model page on the Verified date); prepaid from $5, card or PayPal",
     "payments": [
       "card",
       "PayPal"
